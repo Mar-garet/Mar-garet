@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-24T01:27:54.929622+00:00",
+  "updated_at": "2026-12-24T10:19:59.581250+00:00",
   "repositories": {
     "SWE-bench/experiments": 291,
-    "getpaseo/paseo": 28747,
-    "pydantic/pydantic-ai": 21907,
-    "BerriAI/litellm": 65618,
-    "vectorize-io/hindsight": 76079,
-    "earendil-works/pi": 128983,
+    "getpaseo/paseo": 28784,
+    "pydantic/pydantic-ai": 21904,
+    "BerriAI/litellm": 65656,
+    "vectorize-io/hindsight": 76162,
+    "earendil-works/pi": 129152,
     "heymaikol/network-doctor": 464,
-    "vshulcz/deja-vu": 1979
+    "vshulcz/deja-vu": 1985
   }
 }
