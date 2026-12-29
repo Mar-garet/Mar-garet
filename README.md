@@ -52,7 +52,6 @@ I earned my **MSSE from Nanjing University** <img src="assets/education/nanjing-
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/publication-dark.svg?v=2" /><img src="assets/sections/publication-light.svg?v=2" alt="Publication" width="132" height="28" /></picture></p>
 
-**[TOSEM ’26] SGAgent: Suggestion-Guided LLM-Based Multi-Agent Framework for Repository-Level Software Repair.**
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mar-garet/Mar-garet/output/activity/contribution-calendar-v2-dark.svg" />
